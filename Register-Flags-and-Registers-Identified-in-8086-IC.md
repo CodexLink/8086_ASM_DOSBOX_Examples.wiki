@@ -1,4 +1,4 @@
-
+The list contains the equivalence of the abbreviations of the segments or registers or even flags. Note that some of these are unidentified.
 
 1. AX — Accumulator Registry
 2. DX — Data Registry
